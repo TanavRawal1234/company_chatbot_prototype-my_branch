@@ -1,0 +1,6 @@
+{
+  "my_server": {
+    "url": "mssql+pyodbc://sa:***@TANAV/DPR_db?TrustServerCertificate=yes&driver=SQL+Server",
+    "desc": "Main DPR_db on TANAV (SQL Server 2012)"
+  }
+}

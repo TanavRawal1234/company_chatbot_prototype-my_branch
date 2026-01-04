@@ -1,0 +1,28 @@
+ApexTech Solutions Inc. - Internal Corporate Policies (2025)
+
+1. Remote Work Policy
+   - All employees eligible for 100% remote work effective Jan 1, 2025
+   - Mandatory in-office collaboration days: first Wednesday of each month
+   - Company provides $750 annual home-office equipment stipend
+
+2. Data Security & Acceptable Use Policy
+   - Mandatory MFA on all corporate accounts
+   - Zero-trust architecture fully implemented Q4 2024
+   - Personal devices prohibited from accessing Level-3 confidential data
+   - Annual phishing training completion rate target: 98%
+
+3. Environmental Responsibility Policy
+   - Carbon-neutral goal achieved December 2024
+   - All company vehicles switched to EV fleet by end of 2025
+   - 100% renewable energy usage across all offices
+
+4. Diversity & Inclusion Targets (2025-2027)
+   - 40% women in leadership roles by 2027 (current: 32%)
+   - 25% underrepresented minorities in tech roles by 2027 (current: 19%)
+
+5. Compensation & Benefits
+   - Minimum starting salary across all roles: $85,000 USD
+   - Unlimited PTO policy (minimum 20 days encouraged)
+   - 401(k) match increased to 8% in 2025
+
+Last updated: December 1, 2025

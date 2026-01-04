@@ -1,0 +1,16 @@
+[
+    {
+        "type": "sql",
+        "name": "company_db",
+        "uri": "sqlite:///data/company.db",
+        "tables": [
+            "employees",
+            "inventory"
+        ]
+    },
+    {
+        "type": "docs",
+        "name": "policies",
+        "path": "data/policies"
+    }
+]

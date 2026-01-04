@@ -1,0 +1,685 @@
+2025-12-21 19:07:40 | INFO     | werkzeug        | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-21 19:07:40 | INFO     | werkzeug        | [33mPress CTRL+C to quit[0m
+2025-12-21 19:07:40 | INFO     | werkzeug        |  * Restarting with stat
+2025-12-21 19:07:42 | WARNING  | werkzeug        |  * Debugger is active!
+2025-12-21 19:07:42 | INFO     | werkzeug        |  * Debugger PIN: 681-247-913
+2025-12-21 19:07:43 | INFO     | werkzeug        | 127.0.0.1 - - [21/Dec/2025 19:07:43] "GET / HTTP/1.1" 200 -
+2025-12-21 19:07:43 | INFO     | werkzeug        | 127.0.0.1 - - [21/Dec/2025 19:07:43] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-21 19:08:22 | INFO     | multiple_agent  | ✓ Router agent ready (gpt-4o-mini)
+2025-12-21 19:08:27 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-21 19:08:27 | INFO     | multiple_agent  | ✓ Routed to VISUALIZATION in 5.13s
+2025-12-21 19:08:27 | INFO     | multiple_agent  | → Using Visualization Agent
+2025-12-21 19:08:27 | INFO     | multiple_agent  | ✓ Visualization agent ready
+2025-12-21 19:08:29 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-21 19:08:32 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-21 19:08:32 | INFO     | multiple_agent  | ✓ Total query time: 9.96s
+2025-12-21 19:08:32 | INFO     | werkzeug        | 127.0.0.1 - - [21/Dec/2025 19:08:32] "POST /chat HTTP/1.1" 200 -
+2025-12-23 13:17:39 | INFO     | multiple_agent  | ======================================================================
+2025-12-23 13:17:39 | INFO     | multiple_agent  | INITIALIZING OPTIMIZED MULTI-AGENT SYSTEM
+2025-12-23 13:17:39 | INFO     | multiple_agent  | ======================================================================
+2025-12-23 13:17:39 | INFO     | multiple_agent  | Loading database schema into cache...
+2025-12-23 13:17:39 | INFO     | multiple_agent  | Schema cached for 1 tables in 0.03s
+2025-12-23 13:17:39 | INFO     | multiple_agent  | ✓ Database ready: data/databases\company.db
+2025-12-23 13:17:39 | INFO     | multiple_agent  | Loading vector index...
+2025-12-23 13:17:39 | INFO     | llama_index.core.indices.loading | Loading all indices.
+2025-12-23 13:17:39 | WARNING  | multiple_agent  | ⚠️  Could not load vector index: 
+******
+Could not load OpenAI embedding model. If you intended to use OpenAI, please check your OPENAI_API_KEY.
+Original error:
+No API key found for OpenAI.
+Please set either the OPENAI_API_KEY environment variable or openai.api_key prior to initialization.
+API keys can be found or created at https://platform.openai.com/account/api-keys
+
+Consider using embed_model='local'.
+Visit our documentation for more embedding options: https://docs.llamaindex.ai/en/stable/module_guides/models/embeddings.html#modules
+******
+2025-12-23 13:17:39 | WARNING  | multiple_agent  | ⚠️  Document search will be limited
+2025-12-23 13:17:39 | INFO     | multiple_agent  | ✓ Router agent ready (gpt-4o-mini)
+2025-12-23 13:17:39 | INFO     | multiple_agent  | ✓ SQL agent ready (gpt-4o-mini)
+2025-12-23 13:17:39 | INFO     | multiple_agent  | ✓ Visualization agent ready
+2025-12-23 13:17:39 | INFO     | multiple_agent  | ✓ Analytics agent ready
+2025-12-23 13:17:39 | INFO     | multiple_agent  | ======================================================================
+2025-12-23 13:17:39 | INFO     | multiple_agent  | ✓ SYSTEM READY
+2025-12-23 13:17:39 | INFO     | multiple_agent  | ✓ Schema cached: 1 tables
+2025-12-23 13:17:39 | INFO     | multiple_agent  | ✓ Query cache: {'size': 0, 'max_size': 50, 'ttl': 300}
+2025-12-23 13:17:39 | INFO     | multiple_agent  | ✓ Router agent: Ready
+2025-12-23 13:17:39 | INFO     | multiple_agent  | ✓ SQL agent: Ready
+2025-12-23 13:17:39 | INFO     | multiple_agent  | ✓ Viz agent: Ready
+2025-12-23 13:17:39 | INFO     | multiple_agent  | ✓ Analytics agent: Ready
+2025-12-23 13:17:39 | INFO     | multiple_agent  | ✓ Document agent: Waiting for documents
+2025-12-23 13:17:39 | INFO     | multiple_agent  | ======================================================================
+2025-12-23 13:17:39 | INFO     | werkzeug        | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-23 13:17:39 | INFO     | werkzeug        | [33mPress CTRL+C to quit[0m
+2025-12-23 13:17:39 | INFO     | werkzeug        |  * Restarting with stat
+2025-12-23 13:17:42 | INFO     | multiple_agent  | ======================================================================
+2025-12-23 13:17:42 | INFO     | multiple_agent  | INITIALIZING OPTIMIZED MULTI-AGENT SYSTEM
+2025-12-23 13:17:42 | INFO     | multiple_agent  | ======================================================================
+2025-12-23 13:17:42 | INFO     | multiple_agent  | Loading database schema into cache...
+2025-12-23 13:17:42 | INFO     | multiple_agent  | Schema cached for 1 tables in 0.01s
+2025-12-23 13:17:42 | INFO     | multiple_agent  | ✓ Database ready: data/databases\company.db
+2025-12-23 13:17:42 | INFO     | multiple_agent  | Loading vector index...
+2025-12-23 13:17:42 | INFO     | llama_index.core.indices.loading | Loading all indices.
+2025-12-23 13:17:42 | INFO     | multiple_agent  | ✓ Vector index ready
+2025-12-23 13:17:42 | INFO     | multiple_agent  | ✓ Router agent ready (gpt-4o-mini)
+2025-12-23 13:17:42 | INFO     | multiple_agent  | ✓ SQL agent ready (gpt-4o-mini)
+2025-12-23 13:17:42 | INFO     | multiple_agent  | ✓ Visualization agent ready
+2025-12-23 13:17:42 | INFO     | multiple_agent  | ✓ Analytics agent ready
+2025-12-23 13:17:42 | INFO     | multiple_agent  | ✓ Document agent ready
+2025-12-23 13:17:42 | INFO     | multiple_agent  | ======================================================================
+2025-12-23 13:17:42 | INFO     | multiple_agent  | ✓ SYSTEM READY
+2025-12-23 13:17:42 | INFO     | multiple_agent  | ✓ Schema cached: 1 tables
+2025-12-23 13:17:42 | INFO     | multiple_agent  | ✓ Query cache: {'size': 0, 'max_size': 50, 'ttl': 300}
+2025-12-23 13:17:42 | INFO     | multiple_agent  | ✓ Router agent: Ready
+2025-12-23 13:17:42 | INFO     | multiple_agent  | ✓ SQL agent: Ready
+2025-12-23 13:17:42 | INFO     | multiple_agent  | ✓ Viz agent: Ready
+2025-12-23 13:17:42 | INFO     | multiple_agent  | ✓ Analytics agent: Ready
+2025-12-23 13:17:42 | INFO     | multiple_agent  | ✓ Document agent: Ready
+2025-12-23 13:17:42 | INFO     | multiple_agent  | ======================================================================
+2025-12-23 13:17:42 | WARNING  | werkzeug        |  * Debugger is active!
+2025-12-23 13:17:42 | INFO     | werkzeug        |  * Debugger PIN: 681-247-913
+2025-12-23 13:25:18 | INFO     | werkzeug        | 127.0.0.1 - - [23/Dec/2025 13:25:18] "GET / HTTP/1.1" 200 -
+2025-12-23 13:25:18 | INFO     | werkzeug        | 127.0.0.1 - - [23/Dec/2025 13:25:18] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-23 13:25:44 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 13:25:44 | INFO     | multiple_agent  | ✓ Routed to ANALYSIS in 2.05s
+2025-12-23 13:25:44 | INFO     | multiple_agent  | → Using Analytics Agent
+2025-12-23 13:25:46 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 13:25:46 | ERROR    | multiple_agent  | Analysis error: (sqlite3.OperationalError) no such table: data_table
+[SQL: SELECT * FROM data_table LIMIT 10000]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-23 13:25:48 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 13:25:48 | INFO     | multiple_agent  | ✗ Cache MISS
+2025-12-23 13:25:48 | INFO     | multiple_agent  | Executing SQL: SELECT name FROM sqlite_master WHERE type='table';...
+2025-12-23 13:25:48 | INFO     | multiple_agent  | ✓ Query returned 2 rows in 0.015s
+2025-12-23 13:25:48 | INFO     | multiple_agent  | Cached result for query: SELECT name FROM sqlite_master WHERE type='table';...
+2025-12-23 13:25:50 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 13:25:50 | INFO     | multiple_agent  | Analyzing 10000 rows
+2025-12-23 13:25:50 | INFO     | multiple_agent  | ✓ Analysis completed in 0.14s
+2025-12-23 13:25:56 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 13:25:56 | INFO     | multiple_agent  | ✓ Total query time: 13.53s
+2025-12-23 13:25:56 | INFO     | werkzeug        | 127.0.0.1 - - [23/Dec/2025 13:25:56] "POST /chat HTTP/1.1" 200 -
+2025-12-23 13:28:44 | INFO     | werkzeug        | 127.0.0.1 - - [23/Dec/2025 13:28:44] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-12-23 13:33:15 | INFO     | werkzeug        | 127.0.0.1 - - [23/Dec/2025 13:33:15] "GET / HTTP/1.1" 200 -
+2025-12-23 13:33:36 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 13:33:36 | INFO     | multiple_agent  | ✓ Routed to VISUALIZATION in 1.51s
+2025-12-23 13:33:36 | INFO     | multiple_agent  | → Using Visualization Agent
+2025-12-23 13:33:40 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 13:33:40 | ERROR    | multiple_agent  | Visualization error: (sqlite3.OperationalError) no such table: sales_data
+[SQL: SELECT date, sales FROM sales_data ORDER BY date LIMIT 1000]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-23 13:33:43 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 13:33:43 | INFO     | multiple_agent  | ✗ Cache EXPIRED (age: 474.9s)
+2025-12-23 13:33:43 | INFO     | multiple_agent  | ✗ Cache MISS
+2025-12-23 13:33:43 | INFO     | multiple_agent  | Executing SQL: SELECT name FROM sqlite_master WHERE type='table';...
+2025-12-23 13:33:43 | INFO     | multiple_agent  | ✓ Query returned 2 rows in 0.000s
+2025-12-23 13:33:43 | INFO     | multiple_agent  | Cached result for query: SELECT name FROM sqlite_master WHERE type='table';...
+2025-12-23 13:33:44 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 13:33:44 | ERROR    | multiple_agent  | Visualization error: (sqlite3.OperationalError) no such column: sales
+[SQL: SELECT date, sales FROM sales ORDER BY date LIMIT 1000]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-23 13:33:46 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 13:33:46 | INFO     | multiple_agent  | Executing SQL: PRAGMA table_info(sales);...
+2025-12-23 13:33:46 | INFO     | multiple_agent  | ✓ Query returned 11 rows in 0.001s
+2025-12-23 13:33:47 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 13:33:47 | INFO     | multiple_agent  | Creating line with 1000 rows
+2025-12-23 13:33:50 | INFO     | multiple_agent  | ✓ Visualization created in 2.39s
+2025-12-23 13:33:57 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 13:33:57 | INFO     | multiple_agent  | ✓ Total query time: 22.69s
+2025-12-23 13:33:57 | INFO     | werkzeug        | 127.0.0.1 - - [23/Dec/2025 13:33:57] "POST /chat HTTP/1.1" 200 -
+2025-12-23 13:34:19 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 13:34:19 | INFO     | multiple_agent  | ✓ Routed to VISUALIZATION in 0.88s
+2025-12-23 13:34:19 | INFO     | multiple_agent  | → Using Visualization Agent
+2025-12-23 13:34:22 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 13:34:22 | ERROR    | multiple_agent  | Visualization error: (sqlite3.OperationalError) no such table: sales_data
+[SQL: SELECT date, revenue FROM sales_data ORDER BY date LIMIT 1000]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-23 13:34:24 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 13:34:24 | INFO     | multiple_agent  | ✓ Cache HIT (age: 41.7s)
+2025-12-23 13:34:26 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 13:34:26 | INFO     | multiple_agent  | Creating line with 1000 rows
+2025-12-23 13:34:26 | INFO     | multiple_agent  | ✓ Visualization created in 0.05s
+2025-12-23 13:34:34 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 13:34:34 | INFO     | multiple_agent  | ✓ Total query time: 16.12s
+2025-12-23 13:34:34 | INFO     | werkzeug        | 127.0.0.1 - - [23/Dec/2025 13:34:34] "POST /chat HTTP/1.1" 200 -
+2025-12-23 16:40:29 | INFO     | multiple_agent  | ======================================================================
+2025-12-23 16:40:29 | INFO     | multiple_agent  | INITIALIZING OPTIMIZED MULTI-AGENT SYSTEM
+2025-12-23 16:40:29 | INFO     | multiple_agent  | ======================================================================
+2025-12-23 16:40:29 | INFO     | multiple_agent  | Loading database schema into cache...
+2025-12-23 16:40:29 | INFO     | multiple_agent  | Schema cached for 1 tables in 0.02s
+2025-12-23 16:40:29 | INFO     | multiple_agent  | ✓ Database ready: data/databases\company.db
+2025-12-23 16:40:29 | INFO     | multiple_agent  | Loading vector index...
+2025-12-23 16:40:29 | INFO     | llama_index.core.indices.loading | Loading all indices.
+2025-12-23 16:40:29 | WARNING  | multiple_agent  | ⚠️  Could not load vector index: 
+******
+Could not load OpenAI embedding model. If you intended to use OpenAI, please check your OPENAI_API_KEY.
+Original error:
+No API key found for OpenAI.
+Please set either the OPENAI_API_KEY environment variable or openai.api_key prior to initialization.
+API keys can be found or created at https://platform.openai.com/account/api-keys
+
+Consider using embed_model='local'.
+Visit our documentation for more embedding options: https://docs.llamaindex.ai/en/stable/module_guides/models/embeddings.html#modules
+******
+2025-12-23 16:40:29 | WARNING  | multiple_agent  | ⚠️  Document search will be limited
+2025-12-23 16:40:29 | INFO     | multiple_agent  | ✓ Router agent ready (gpt-4o-mini)
+2025-12-23 16:40:29 | INFO     | multiple_agent  | ✓ SQL agent ready (gpt-4o-mini)
+2025-12-23 16:40:29 | INFO     | multiple_agent  | ✓ Visualization agent ready
+2025-12-23 16:40:29 | INFO     | multiple_agent  | ✓ Analytics agent ready
+2025-12-23 16:40:29 | INFO     | multiple_agent  | ======================================================================
+2025-12-23 16:40:29 | INFO     | multiple_agent  | ✓ SYSTEM READY
+2025-12-23 16:40:29 | INFO     | multiple_agent  | ✓ Schema cached: 1 tables
+2025-12-23 16:40:29 | INFO     | multiple_agent  | ✓ Query cache: {'size': 0, 'max_size': 50, 'ttl': 300}
+2025-12-23 16:40:29 | INFO     | multiple_agent  | ✓ Router agent: Ready
+2025-12-23 16:40:29 | INFO     | multiple_agent  | ✓ SQL agent: Ready
+2025-12-23 16:40:29 | INFO     | multiple_agent  | ✓ Viz agent: Ready
+2025-12-23 16:40:29 | INFO     | multiple_agent  | ✓ Analytics agent: Ready
+2025-12-23 16:40:29 | INFO     | multiple_agent  | ✓ Document agent: Waiting for documents
+2025-12-23 16:40:29 | INFO     | multiple_agent  | ======================================================================
+2025-12-23 16:40:29 | INFO     | werkzeug        | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-23 16:40:29 | INFO     | werkzeug        | [33mPress CTRL+C to quit[0m
+2025-12-23 16:40:29 | INFO     | werkzeug        |  * Restarting with stat
+2025-12-23 16:40:32 | INFO     | multiple_agent  | ======================================================================
+2025-12-23 16:40:32 | INFO     | multiple_agent  | INITIALIZING OPTIMIZED MULTI-AGENT SYSTEM
+2025-12-23 16:40:32 | INFO     | multiple_agent  | ======================================================================
+2025-12-23 16:40:32 | INFO     | multiple_agent  | Loading database schema into cache...
+2025-12-23 16:40:32 | INFO     | multiple_agent  | Schema cached for 1 tables in 0.01s
+2025-12-23 16:40:32 | INFO     | multiple_agent  | ✓ Database ready: data/databases\company.db
+2025-12-23 16:40:32 | INFO     | multiple_agent  | Loading vector index...
+2025-12-23 16:40:32 | INFO     | llama_index.core.indices.loading | Loading all indices.
+2025-12-23 16:40:32 | INFO     | multiple_agent  | ✓ Vector index ready
+2025-12-23 16:40:32 | INFO     | multiple_agent  | ✓ Router agent ready (gpt-4o-mini)
+2025-12-23 16:40:32 | INFO     | multiple_agent  | ✓ SQL agent ready (gpt-4o-mini)
+2025-12-23 16:40:32 | INFO     | multiple_agent  | ✓ Visualization agent ready
+2025-12-23 16:40:32 | INFO     | multiple_agent  | ✓ Analytics agent ready
+2025-12-23 16:40:32 | INFO     | multiple_agent  | ✓ Document agent ready
+2025-12-23 16:40:32 | INFO     | multiple_agent  | ======================================================================
+2025-12-23 16:40:32 | INFO     | multiple_agent  | ✓ SYSTEM READY
+2025-12-23 16:40:32 | INFO     | multiple_agent  | ✓ Schema cached: 1 tables
+2025-12-23 16:40:32 | INFO     | multiple_agent  | ✓ Query cache: {'size': 0, 'max_size': 50, 'ttl': 300}
+2025-12-23 16:40:32 | INFO     | multiple_agent  | ✓ Router agent: Ready
+2025-12-23 16:40:32 | INFO     | multiple_agent  | ✓ SQL agent: Ready
+2025-12-23 16:40:32 | INFO     | multiple_agent  | ✓ Viz agent: Ready
+2025-12-23 16:40:32 | INFO     | multiple_agent  | ✓ Analytics agent: Ready
+2025-12-23 16:40:32 | INFO     | multiple_agent  | ✓ Document agent: Ready
+2025-12-23 16:40:32 | INFO     | multiple_agent  | ======================================================================
+2025-12-23 16:40:32 | WARNING  | werkzeug        |  * Debugger is active!
+2025-12-23 16:40:32 | INFO     | werkzeug        |  * Debugger PIN: 681-247-913
+2025-12-23 16:40:57 | INFO     | werkzeug        | 127.0.0.1 - - [23/Dec/2025 16:40:57] "GET / HTTP/1.1" 200 -
+2025-12-23 16:45:13 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 16:45:13 | INFO     | multiple_agent  | ✓ Routed to ANALYSIS in 1.45s
+2025-12-23 16:45:13 | INFO     | multiple_agent  | → Using Analytics Agent
+2025-12-23 16:45:16 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 16:45:16 | ERROR    | multiple_agent  | Analysis error: (sqlite3.OperationalError) no such table: sales_data
+[SQL: SELECT * FROM sales_data LIMIT 10000]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-23 16:45:18 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 16:45:18 | INFO     | multiple_agent  | ✗ Cache MISS
+2025-12-23 16:45:18 | INFO     | multiple_agent  | Executing SQL: SELECT name FROM sqlite_master WHERE type='table';...
+2025-12-23 16:45:18 | INFO     | multiple_agent  | ✓ Query returned 2 rows in 0.001s
+2025-12-23 16:45:18 | INFO     | multiple_agent  | Cached result for query: SELECT name FROM sqlite_master WHERE type='table';...
+2025-12-23 16:45:20 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 16:45:20 | INFO     | multiple_agent  | Analyzing 10000 rows
+2025-12-23 16:45:20 | INFO     | multiple_agent  | ✓ Analysis completed in 0.14s
+2025-12-23 16:45:27 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 16:45:27 | INFO     | multiple_agent  | ✓ Total query time: 15.45s
+2025-12-23 16:45:27 | INFO     | werkzeug        | 127.0.0.1 - - [23/Dec/2025 16:45:27] "POST /chat HTTP/1.1" 200 -
+2025-12-23 16:47:15 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 16:47:15 | INFO     | multiple_agent  | ✓ Routed to ANALYSIS in 1.71s
+2025-12-23 16:47:15 | INFO     | multiple_agent  | → Using Analytics Agent
+2025-12-23 16:47:17 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 16:47:17 | ERROR    | multiple_agent  | Analysis error: (sqlite3.OperationalError) no such table: sales_data
+[SQL: SELECT revenue, expenses FROM sales_data LIMIT 10000]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-23 16:47:18 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 16:47:18 | INFO     | multiple_agent  | ✓ Cache HIT (age: 120.4s)
+2025-12-23 16:47:20 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 16:47:20 | INFO     | multiple_agent  | Executing SQL: PRAGMA table_info(sales);...
+2025-12-23 16:47:20 | INFO     | multiple_agent  | ✓ Query returned 11 rows in 0.000s
+2025-12-23 16:47:22 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 16:47:22 | INFO     | multiple_agent  | Analyzing 10000 rows
+2025-12-23 16:47:22 | INFO     | multiple_agent  | ✓ Analysis completed in 0.03s
+2025-12-23 16:47:28 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 16:47:28 | INFO     | multiple_agent  | ✓ Total query time: 14.25s
+2025-12-23 16:47:28 | INFO     | werkzeug        | 127.0.0.1 - - [23/Dec/2025 16:47:28] "POST /chat HTTP/1.1" 200 -
+2025-12-23 16:54:21 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 16:54:21 | INFO     | multiple_agent  | ✓ Routed to VISUALIZATION in 1.31s
+2025-12-23 16:54:21 | INFO     | multiple_agent  | → Using Visualization Agent
+2025-12-23 16:54:23 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 16:54:23 | INFO     | multiple_agent  | ✗ Cache MISS
+2025-12-23 16:54:23 | INFO     | multiple_agent  | Executing SQL: SELECT product_name, SUM(revenue) as total_revenue FROM sales GROUP BY product_name ORDER BY total_r...
+2025-12-23 16:54:23 | ERROR    | multiple_agent  | SQL Error: (sqlite3.OperationalError) no such column: product_name
+[SQL: SELECT product_name, SUM(revenue) as total_revenue FROM sales GROUP BY product_name ORDER BY total_revenue DESC LIMIT 10]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-23 16:54:25 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 16:54:25 | INFO     | multiple_agent  | Executing SQL: PRAGMA table_info(sales)...
+2025-12-23 16:54:25 | INFO     | multiple_agent  | ✓ Query returned 11 rows in 0.000s
+2025-12-23 16:54:26 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 16:54:26 | INFO     | multiple_agent  | ✗ Cache MISS
+2025-12-23 16:54:26 | INFO     | multiple_agent  | Executing SQL: SELECT product_category, SUM(revenue) as total_revenue FROM sales GROUP BY product_category ORDER BY...
+2025-12-23 16:54:26 | INFO     | multiple_agent  | ✓ Query returned 5 rows in 0.006s
+2025-12-23 16:54:26 | INFO     | multiple_agent  | Cached result for query: SELECT product_category, SUM(revenue) as total_revenue FROM ...
+2025-12-23 16:54:28 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 16:54:28 | INFO     | multiple_agent  | Creating bar with 5 rows
+2025-12-23 16:54:28 | INFO     | multiple_agent  | ✓ Visualization created in 0.36s
+2025-12-23 16:54:31 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 16:54:31 | WARNING  | multiple_agent  | ⚠️  Visualization HTML missing from agent response - adding it now
+2025-12-23 16:54:31 | INFO     | multiple_agent  | ✓ Total query time: 11.33s
+2025-12-23 16:54:31 | INFO     | werkzeug        | 127.0.0.1 - - [23/Dec/2025 16:54:31] "POST /chat HTTP/1.1" 200 -
+2025-12-23 16:54:56 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 16:54:56 | INFO     | multiple_agent  | ✓ Routed to VISUALIZATION in 0.73s
+2025-12-23 16:54:56 | INFO     | multiple_agent  | → Using Visualization Agent
+2025-12-23 16:54:57 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 16:54:57 | INFO     | multiple_agent  | ✗ Cache MISS
+2025-12-23 16:54:57 | INFO     | multiple_agent  | Executing SQL: SELECT product_name, SUM(revenue) as total_revenue FROM sales GROUP BY product_name ORDER BY total_r...
+2025-12-23 16:54:57 | ERROR    | multiple_agent  | SQL Error: (sqlite3.OperationalError) no such column: product_name
+[SQL: SELECT product_name, SUM(revenue) as total_revenue FROM sales GROUP BY product_name ORDER BY total_revenue DESC LIMIT 10]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-12-23 16:54:59 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 16:54:59 | INFO     | multiple_agent  | Executing SQL: PRAGMA table_info(sales)...
+2025-12-23 16:54:59 | INFO     | multiple_agent  | ✓ Query returned 11 rows in 0.000s
+2025-12-23 16:55:00 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 16:55:00 | INFO     | multiple_agent  | ✓ Cache HIT (age: 34.0s)
+2025-12-23 16:55:02 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 16:55:02 | INFO     | multiple_agent  | Creating bar with 5 rows
+2025-12-23 16:55:02 | INFO     | multiple_agent  | ✓ Visualization created in 0.05s
+2025-12-23 16:55:05 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-23 16:55:05 | WARNING  | multiple_agent  | ⚠️  Visualization HTML missing from agent response - adding it now
+2025-12-23 16:55:05 | INFO     | multiple_agent  | ✓ Total query time: 10.10s
+2025-12-23 16:55:05 | INFO     | werkzeug        | 127.0.0.1 - - [23/Dec/2025 16:55:05] "POST /chat HTTP/1.1" 200 -
+2026-01-02 22:30:05 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:30:05 | INFO     | multiple_agent  | INITIALIZING OPTIMIZED MULTI-AGENT SYSTEM
+2026-01-02 22:30:05 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:30:05 | WARNING  | multiple_agent  | ⚠️  No database found - database features will be limited
+2026-01-02 22:30:05 | WARNING  | multiple_agent  | ⚠️  Expected database at: data/databases/company.db
+2026-01-02 22:30:05 | WARNING  | multiple_agent  | ⚠️  Upload a database file to enable full functionality
+2026-01-02 22:30:05 | INFO     | multiple_agent  | Loading vector index...
+2026-01-02 22:30:05 | INFO     | llama_index.core.indices.loading | Loading all indices.
+2026-01-02 22:30:05 | WARNING  | multiple_agent  | ⚠️  Could not load vector index: 
+******
+Could not load OpenAI embedding model. If you intended to use OpenAI, please check your OPENAI_API_KEY.
+Original error:
+No API key found for OpenAI.
+Please set either the OPENAI_API_KEY environment variable or openai.api_key prior to initialization.
+API keys can be found or created at https://platform.openai.com/account/api-keys
+
+Consider using embed_model='local'.
+Visit our documentation for more embedding options: https://docs.llamaindex.ai/en/stable/module_guides/models/embeddings.html#modules
+******
+2026-01-02 22:30:05 | WARNING  | multiple_agent  | ⚠️  Document search will be limited
+2026-01-02 22:30:05 | INFO     | multiple_agent  | ✓ Router agent ready (gpt-4o-mini)
+2026-01-02 22:30:05 | WARNING  | multiple_agent  | ⚠️  Skipping database-dependent agents (no database loaded)
+2026-01-02 22:30:05 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:30:05 | INFO     | multiple_agent  | ✓ SYSTEM READY
+2026-01-02 22:30:05 | INFO     | multiple_agent  | ✓ Query cache: {'size': 0, 'max_size': 50, 'ttl': 300}
+2026-01-02 22:30:05 | INFO     | multiple_agent  | ✓ Router agent: Ready
+2026-01-02 22:30:05 | INFO     | multiple_agent  | ✓ SQL agent: Waiting for database
+2026-01-02 22:30:05 | INFO     | multiple_agent  | ✓ Viz agent: Waiting for database
+2026-01-02 22:30:05 | INFO     | multiple_agent  | ✓ Analytics agent: Waiting for database
+2026-01-02 22:30:05 | INFO     | multiple_agent  | ✓ Document agent: Waiting for documents
+2026-01-02 22:30:05 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:30:05 | INFO     | werkzeug        | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-01-02 22:30:05 | INFO     | werkzeug        | [33mPress CTRL+C to quit[0m
+2026-01-02 22:30:05 | INFO     | werkzeug        |  * Restarting with stat
+2026-01-02 22:30:07 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:30:07 | INFO     | multiple_agent  | INITIALIZING OPTIMIZED MULTI-AGENT SYSTEM
+2026-01-02 22:30:07 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:30:07 | WARNING  | multiple_agent  | ⚠️  No database found - database features will be limited
+2026-01-02 22:30:07 | WARNING  | multiple_agent  | ⚠️  Expected database at: data/databases/company.db
+2026-01-02 22:30:07 | WARNING  | multiple_agent  | ⚠️  Upload a database file to enable full functionality
+2026-01-02 22:30:07 | INFO     | multiple_agent  | Loading vector index...
+2026-01-02 22:30:07 | INFO     | llama_index.core.indices.loading | Loading all indices.
+2026-01-02 22:30:07 | WARNING  | multiple_agent  | ⚠️  Could not load vector index: 
+******
+Could not load OpenAI embedding model. If you intended to use OpenAI, please check your OPENAI_API_KEY.
+Original error:
+No API key found for OpenAI.
+Please set either the OPENAI_API_KEY environment variable or openai.api_key prior to initialization.
+API keys can be found or created at https://platform.openai.com/account/api-keys
+
+Consider using embed_model='local'.
+Visit our documentation for more embedding options: https://docs.llamaindex.ai/en/stable/module_guides/models/embeddings.html#modules
+******
+2026-01-02 22:30:07 | WARNING  | multiple_agent  | ⚠️  Document search will be limited
+2026-01-02 22:30:07 | INFO     | multiple_agent  | ✓ Router agent ready (gpt-4o-mini)
+2026-01-02 22:30:07 | WARNING  | multiple_agent  | ⚠️  Skipping database-dependent agents (no database loaded)
+2026-01-02 22:30:07 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:30:07 | INFO     | multiple_agent  | ✓ SYSTEM READY
+2026-01-02 22:30:07 | INFO     | multiple_agent  | ✓ Query cache: {'size': 0, 'max_size': 50, 'ttl': 300}
+2026-01-02 22:30:07 | INFO     | multiple_agent  | ✓ Router agent: Ready
+2026-01-02 22:30:07 | INFO     | multiple_agent  | ✓ SQL agent: Waiting for database
+2026-01-02 22:30:07 | INFO     | multiple_agent  | ✓ Viz agent: Waiting for database
+2026-01-02 22:30:07 | INFO     | multiple_agent  | ✓ Analytics agent: Waiting for database
+2026-01-02 22:30:07 | INFO     | multiple_agent  | ✓ Document agent: Waiting for documents
+2026-01-02 22:30:07 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:30:07 | WARNING  | werkzeug        |  * Debugger is active!
+2026-01-02 22:30:07 | INFO     | werkzeug        |  * Debugger PIN: 593-242-701
+2026-01-02 22:30:32 | INFO     | werkzeug        | 127.0.0.1 - - [02/Jan/2026 22:30:32] "GET / HTTP/1.1" 200 -
+2026-01-02 22:30:32 | INFO     | werkzeug        | 127.0.0.1 - - [02/Jan/2026 22:30:32] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-02 22:30:36 | INFO     | werkzeug        | 127.0.0.1 - - [02/Jan/2026 22:30:36] "POST /chat HTTP/1.1" 200 -
+2026-01-02 22:31:03 | INFO     | werkzeug        | 127.0.0.1 - - [02/Jan/2026 22:31:03] "POST /chat HTTP/1.1" 200 -
+2026-01-02 22:35:44 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:35:44 | INFO     | multiple_agent  | INITIALIZING OPTIMIZED MULTI-AGENT SYSTEM
+2026-01-02 22:35:44 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:35:44 | WARNING  | multiple_agent  | ⚠️  No database found - database features will be limited
+2026-01-02 22:35:44 | WARNING  | multiple_agent  | ⚠️  Expected database at: data/databases/company.db
+2026-01-02 22:35:44 | WARNING  | multiple_agent  | ⚠️  Upload a database file to enable full functionality
+2026-01-02 22:35:44 | INFO     | multiple_agent  | Loading vector index...
+2026-01-02 22:35:44 | INFO     | llama_index.core.indices.loading | Loading all indices.
+2026-01-02 22:35:44 | WARNING  | multiple_agent  | ⚠️  Could not load vector index: 
+******
+Could not load OpenAI embedding model. If you intended to use OpenAI, please check your OPENAI_API_KEY.
+Original error:
+No API key found for OpenAI.
+Please set either the OPENAI_API_KEY environment variable or openai.api_key prior to initialization.
+API keys can be found or created at https://platform.openai.com/account/api-keys
+
+Consider using embed_model='local'.
+Visit our documentation for more embedding options: https://docs.llamaindex.ai/en/stable/module_guides/models/embeddings.html#modules
+******
+2026-01-02 22:35:44 | WARNING  | multiple_agent  | ⚠️  Document search will be limited
+2026-01-02 22:35:45 | INFO     | multiple_agent  | ✓ Router agent ready (gpt-4o-mini)
+2026-01-02 22:35:45 | WARNING  | multiple_agent  | ⚠️  Skipping database-dependent agents (no database loaded)
+2026-01-02 22:35:45 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:35:45 | INFO     | multiple_agent  | ✓ SYSTEM READY
+2026-01-02 22:35:45 | INFO     | multiple_agent  | ✓ Query cache: {'size': 0, 'max_size': 50, 'ttl': 300}
+2026-01-02 22:35:45 | INFO     | multiple_agent  | ✓ Router agent: Ready
+2026-01-02 22:35:45 | INFO     | multiple_agent  | ✓ SQL agent: Waiting for database
+2026-01-02 22:35:45 | INFO     | multiple_agent  | ✓ Viz agent: Waiting for database
+2026-01-02 22:35:45 | INFO     | multiple_agent  | ✓ Analytics agent: Waiting for database
+2026-01-02 22:35:45 | INFO     | multiple_agent  | ✓ Document agent: Waiting for documents
+2026-01-02 22:35:45 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:35:45 | INFO     | werkzeug        | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-01-02 22:35:45 | INFO     | werkzeug        | [33mPress CTRL+C to quit[0m
+2026-01-02 22:35:45 | INFO     | werkzeug        |  * Restarting with stat
+2026-01-02 22:35:46 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:35:46 | INFO     | multiple_agent  | INITIALIZING OPTIMIZED MULTI-AGENT SYSTEM
+2026-01-02 22:35:46 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:35:46 | WARNING  | multiple_agent  | ⚠️  No database found - database features will be limited
+2026-01-02 22:35:46 | WARNING  | multiple_agent  | ⚠️  Expected database at: data/databases/company.db
+2026-01-02 22:35:46 | WARNING  | multiple_agent  | ⚠️  Upload a database file to enable full functionality
+2026-01-02 22:35:46 | INFO     | multiple_agent  | Loading vector index...
+2026-01-02 22:35:46 | INFO     | llama_index.core.indices.loading | Loading all indices.
+2026-01-02 22:35:47 | INFO     | multiple_agent  | ✓ Vector index ready
+2026-01-02 22:35:47 | INFO     | multiple_agent  | ✓ Router agent ready (gpt-4o-mini)
+2026-01-02 22:35:47 | WARNING  | multiple_agent  | ⚠️  Skipping database-dependent agents (no database loaded)
+2026-01-02 22:35:47 | INFO     | multiple_agent  | ✓ Document agent ready
+2026-01-02 22:35:47 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:35:47 | INFO     | multiple_agent  | ✓ SYSTEM READY
+2026-01-02 22:35:47 | INFO     | multiple_agent  | ✓ Query cache: {'size': 0, 'max_size': 50, 'ttl': 300}
+2026-01-02 22:35:47 | INFO     | multiple_agent  | ✓ Router agent: Ready
+2026-01-02 22:35:47 | INFO     | multiple_agent  | ✓ SQL agent: Waiting for database
+2026-01-02 22:35:47 | INFO     | multiple_agent  | ✓ Viz agent: Waiting for database
+2026-01-02 22:35:47 | INFO     | multiple_agent  | ✓ Analytics agent: Waiting for database
+2026-01-02 22:35:47 | INFO     | multiple_agent  | ✓ Document agent: Ready
+2026-01-02 22:35:47 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:35:47 | WARNING  | werkzeug        |  * Debugger is active!
+2026-01-02 22:35:47 | INFO     | werkzeug        |  * Debugger PIN: 593-242-701
+2026-01-02 22:37:01 | INFO     | werkzeug        |  * Detected change in '/home/tanav/Desktop/company_chatbot_prototype-my_branch/app.py', reloading
+2026-01-02 22:37:02 | INFO     | werkzeug        |  * Restarting with stat
+2026-01-02 22:37:03 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:37:03 | INFO     | multiple_agent  | INITIALIZING OPTIMIZED MULTI-AGENT SYSTEM
+2026-01-02 22:37:03 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:37:03 | WARNING  | multiple_agent  | ⚠️  No database found - database features will be limited
+2026-01-02 22:37:03 | WARNING  | multiple_agent  | ⚠️  Expected database at: data/databases/company.db
+2026-01-02 22:37:03 | WARNING  | multiple_agent  | ⚠️  Upload a database file to enable full functionality
+2026-01-02 22:37:03 | INFO     | multiple_agent  | Loading vector index...
+2026-01-02 22:37:04 | INFO     | llama_index.core.indices.loading | Loading all indices.
+2026-01-02 22:37:04 | INFO     | multiple_agent  | ✓ Vector index ready
+2026-01-02 22:37:04 | INFO     | multiple_agent  | ✓ Router agent ready (gpt-4o-mini)
+2026-01-02 22:37:04 | WARNING  | multiple_agent  | ⚠️  Skipping database-dependent agents (no database loaded)
+2026-01-02 22:37:04 | INFO     | multiple_agent  | ✓ Document agent ready
+2026-01-02 22:37:04 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:37:04 | INFO     | multiple_agent  | ✓ SYSTEM READY
+2026-01-02 22:37:04 | INFO     | multiple_agent  | ✓ Query cache: {'size': 0, 'max_size': 50, 'ttl': 300}
+2026-01-02 22:37:04 | INFO     | multiple_agent  | ✓ Router agent: Ready
+2026-01-02 22:37:04 | INFO     | multiple_agent  | ✓ SQL agent: Waiting for database
+2026-01-02 22:37:04 | INFO     | multiple_agent  | ✓ Viz agent: Waiting for database
+2026-01-02 22:37:04 | INFO     | multiple_agent  | ✓ Analytics agent: Waiting for database
+2026-01-02 22:37:04 | INFO     | multiple_agent  | ✓ Document agent: Ready
+2026-01-02 22:37:04 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:37:04 | WARNING  | werkzeug        |  * Debugger is active!
+2026-01-02 22:37:04 | INFO     | werkzeug        |  * Debugger PIN: 593-242-701
+2026-01-02 22:37:12 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:37:12 | INFO     | multiple_agent  | INITIALIZING OPTIMIZED MULTI-AGENT SYSTEM
+2026-01-02 22:37:12 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:37:12 | WARNING  | multiple_agent  | ⚠️  No database found - database features will be limited
+2026-01-02 22:37:12 | WARNING  | multiple_agent  | ⚠️  Expected database at: data/databases/company.db
+2026-01-02 22:37:12 | WARNING  | multiple_agent  | ⚠️  Upload a database file to enable full functionality
+2026-01-02 22:37:12 | INFO     | multiple_agent  | Loading vector index...
+2026-01-02 22:37:12 | INFO     | llama_index.core.indices.loading | Loading all indices.
+2026-01-02 22:37:12 | WARNING  | multiple_agent  | ⚠️  Could not load vector index: 
+******
+Could not load OpenAI embedding model. If you intended to use OpenAI, please check your OPENAI_API_KEY.
+Original error:
+No API key found for OpenAI.
+Please set either the OPENAI_API_KEY environment variable or openai.api_key prior to initialization.
+API keys can be found or created at https://platform.openai.com/account/api-keys
+
+Consider using embed_model='local'.
+Visit our documentation for more embedding options: https://docs.llamaindex.ai/en/stable/module_guides/models/embeddings.html#modules
+******
+2026-01-02 22:37:12 | WARNING  | multiple_agent  | ⚠️  Document search will be limited
+2026-01-02 22:37:12 | INFO     | multiple_agent  | ✓ Router agent ready (gpt-4o-mini)
+2026-01-02 22:37:12 | WARNING  | multiple_agent  | ⚠️  Skipping database-dependent agents (no database loaded)
+2026-01-02 22:37:12 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:37:12 | INFO     | multiple_agent  | ✓ SYSTEM READY
+2026-01-02 22:37:12 | INFO     | multiple_agent  | ✓ Query cache: {'size': 0, 'max_size': 50, 'ttl': 300}
+2026-01-02 22:37:12 | INFO     | multiple_agent  | ✓ Router agent: Ready
+2026-01-02 22:37:12 | INFO     | multiple_agent  | ✓ SQL agent: Waiting for database
+2026-01-02 22:37:12 | INFO     | multiple_agent  | ✓ Viz agent: Waiting for database
+2026-01-02 22:37:12 | INFO     | multiple_agent  | ✓ Analytics agent: Waiting for database
+2026-01-02 22:37:12 | INFO     | multiple_agent  | ✓ Document agent: Waiting for documents
+2026-01-02 22:37:12 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:37:12 | INFO     | werkzeug        | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-01-02 22:37:12 | INFO     | werkzeug        | [33mPress CTRL+C to quit[0m
+2026-01-02 22:37:12 | INFO     | werkzeug        |  * Restarting with stat
+2026-01-02 22:37:14 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:37:14 | INFO     | multiple_agent  | INITIALIZING OPTIMIZED MULTI-AGENT SYSTEM
+2026-01-02 22:37:14 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:37:14 | WARNING  | multiple_agent  | ⚠️  No database found - database features will be limited
+2026-01-02 22:37:14 | WARNING  | multiple_agent  | ⚠️  Expected database at: data/databases/company.db
+2026-01-02 22:37:14 | WARNING  | multiple_agent  | ⚠️  Upload a database file to enable full functionality
+2026-01-02 22:37:14 | INFO     | multiple_agent  | Loading vector index...
+2026-01-02 22:37:14 | INFO     | llama_index.core.indices.loading | Loading all indices.
+2026-01-02 22:37:14 | INFO     | multiple_agent  | ✓ Vector index ready
+2026-01-02 22:37:14 | INFO     | multiple_agent  | ✓ Router agent ready (gpt-4o-mini)
+2026-01-02 22:37:14 | WARNING  | multiple_agent  | ⚠️  Skipping database-dependent agents (no database loaded)
+2026-01-02 22:37:14 | INFO     | multiple_agent  | ✓ Document agent ready
+2026-01-02 22:37:14 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:37:14 | INFO     | multiple_agent  | ✓ SYSTEM READY
+2026-01-02 22:37:14 | INFO     | multiple_agent  | ✓ Query cache: {'size': 0, 'max_size': 50, 'ttl': 300}
+2026-01-02 22:37:14 | INFO     | multiple_agent  | ✓ Router agent: Ready
+2026-01-02 22:37:14 | INFO     | multiple_agent  | ✓ SQL agent: Waiting for database
+2026-01-02 22:37:14 | INFO     | multiple_agent  | ✓ Viz agent: Waiting for database
+2026-01-02 22:37:14 | INFO     | multiple_agent  | ✓ Analytics agent: Waiting for database
+2026-01-02 22:37:14 | INFO     | multiple_agent  | ✓ Document agent: Ready
+2026-01-02 22:37:14 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:37:14 | WARNING  | werkzeug        |  * Debugger is active!
+2026-01-02 22:37:14 | INFO     | werkzeug        |  * Debugger PIN: 593-242-701
+2026-01-02 22:40:57 | INFO     | werkzeug        |  * Detected change in '/home/tanav/Desktop/company_chatbot_prototype-my_branch/app.py', reloading
+2026-01-02 22:40:57 | INFO     | werkzeug        |  * Restarting with stat
+2026-01-02 22:40:59 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:40:59 | INFO     | multiple_agent  | INITIALIZING OPTIMIZED MULTI-AGENT SYSTEM
+2026-01-02 22:40:59 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:40:59 | WARNING  | multiple_agent  | ⚠️  No database found - database features will be limited
+2026-01-02 22:40:59 | WARNING  | multiple_agent  | ⚠️  Expected database at: data/databases/company.db
+2026-01-02 22:40:59 | WARNING  | multiple_agent  | ⚠️  Upload a database file to enable full functionality
+2026-01-02 22:40:59 | INFO     | multiple_agent  | Loading vector index...
+2026-01-02 22:40:59 | INFO     | llama_index.core.indices.loading | Loading all indices.
+2026-01-02 22:40:59 | INFO     | multiple_agent  | ✓ Vector index ready
+2026-01-02 22:40:59 | INFO     | multiple_agent  | ✓ Router agent ready (gpt-4o-mini)
+2026-01-02 22:40:59 | WARNING  | multiple_agent  | ⚠️  Skipping database-dependent agents (no database loaded)
+2026-01-02 22:40:59 | INFO     | multiple_agent  | ✓ Document agent ready
+2026-01-02 22:40:59 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:40:59 | INFO     | multiple_agent  | ✓ SYSTEM READY
+2026-01-02 22:40:59 | INFO     | multiple_agent  | ✓ Query cache: {'size': 0, 'max_size': 50, 'ttl': 300}
+2026-01-02 22:40:59 | INFO     | multiple_agent  | ✓ Router agent: Ready
+2026-01-02 22:40:59 | INFO     | multiple_agent  | ✓ SQL agent: Waiting for database
+2026-01-02 22:40:59 | INFO     | multiple_agent  | ✓ Viz agent: Waiting for database
+2026-01-02 22:40:59 | INFO     | multiple_agent  | ✓ Analytics agent: Waiting for database
+2026-01-02 22:40:59 | INFO     | multiple_agent  | ✓ Document agent: Ready
+2026-01-02 22:40:59 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:40:59 | WARNING  | werkzeug        |  * Debugger is active!
+2026-01-02 22:40:59 | INFO     | werkzeug        |  * Debugger PIN: 593-242-701
+2026-01-02 22:41:12 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:41:12 | INFO     | multiple_agent  | INITIALIZING OPTIMIZED MULTI-AGENT SYSTEM
+2026-01-02 22:41:12 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:41:12 | WARNING  | multiple_agent  | ⚠️  No database found - database features will be limited
+2026-01-02 22:41:12 | WARNING  | multiple_agent  | ⚠️  Expected database at: data/databases/company.db
+2026-01-02 22:41:12 | WARNING  | multiple_agent  | ⚠️  Upload a database file to enable full functionality
+2026-01-02 22:41:12 | INFO     | multiple_agent  | Loading vector index...
+2026-01-02 22:41:12 | INFO     | llama_index.core.indices.loading | Loading all indices.
+2026-01-02 22:41:12 | INFO     | multiple_agent  | ✓ Vector index ready
+2026-01-02 22:41:12 | INFO     | multiple_agent  | ✓ Router agent ready (gpt-4o-mini)
+2026-01-02 22:41:12 | WARNING  | multiple_agent  | ⚠️  Skipping database-dependent agents (no database loaded)
+2026-01-02 22:41:12 | INFO     | multiple_agent  | ✓ Document agent ready
+2026-01-02 22:41:12 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:41:12 | INFO     | multiple_agent  | ✓ SYSTEM READY
+2026-01-02 22:41:12 | INFO     | multiple_agent  | ✓ Query cache: {'size': 0, 'max_size': 50, 'ttl': 300}
+2026-01-02 22:41:12 | INFO     | multiple_agent  | ✓ Router agent: Ready
+2026-01-02 22:41:12 | INFO     | multiple_agent  | ✓ SQL agent: Waiting for database
+2026-01-02 22:41:12 | INFO     | multiple_agent  | ✓ Viz agent: Waiting for database
+2026-01-02 22:41:12 | INFO     | multiple_agent  | ✓ Analytics agent: Waiting for database
+2026-01-02 22:41:12 | INFO     | multiple_agent  | ✓ Document agent: Ready
+2026-01-02 22:41:12 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:41:12 | INFO     | werkzeug        | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-01-02 22:41:12 | INFO     | werkzeug        | [33mPress CTRL+C to quit[0m
+2026-01-02 22:41:12 | INFO     | werkzeug        |  * Restarting with stat
+2026-01-02 22:41:14 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:41:14 | INFO     | multiple_agent  | INITIALIZING OPTIMIZED MULTI-AGENT SYSTEM
+2026-01-02 22:41:14 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:41:14 | WARNING  | multiple_agent  | ⚠️  No database found - database features will be limited
+2026-01-02 22:41:14 | WARNING  | multiple_agent  | ⚠️  Expected database at: data/databases/company.db
+2026-01-02 22:41:14 | WARNING  | multiple_agent  | ⚠️  Upload a database file to enable full functionality
+2026-01-02 22:41:14 | INFO     | multiple_agent  | Loading vector index...
+2026-01-02 22:41:14 | INFO     | llama_index.core.indices.loading | Loading all indices.
+2026-01-02 22:41:14 | INFO     | multiple_agent  | ✓ Vector index ready
+2026-01-02 22:41:14 | INFO     | multiple_agent  | ✓ Router agent ready (gpt-4o-mini)
+2026-01-02 22:41:14 | WARNING  | multiple_agent  | ⚠️  Skipping database-dependent agents (no database loaded)
+2026-01-02 22:41:14 | INFO     | multiple_agent  | ✓ Document agent ready
+2026-01-02 22:41:14 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:41:14 | INFO     | multiple_agent  | ✓ SYSTEM READY
+2026-01-02 22:41:14 | INFO     | multiple_agent  | ✓ Query cache: {'size': 0, 'max_size': 50, 'ttl': 300}
+2026-01-02 22:41:14 | INFO     | multiple_agent  | ✓ Router agent: Ready
+2026-01-02 22:41:14 | INFO     | multiple_agent  | ✓ SQL agent: Waiting for database
+2026-01-02 22:41:14 | INFO     | multiple_agent  | ✓ Viz agent: Waiting for database
+2026-01-02 22:41:14 | INFO     | multiple_agent  | ✓ Analytics agent: Waiting for database
+2026-01-02 22:41:14 | INFO     | multiple_agent  | ✓ Document agent: Ready
+2026-01-02 22:41:14 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:41:14 | WARNING  | werkzeug        |  * Debugger is active!
+2026-01-02 22:41:14 | INFO     | werkzeug        |  * Debugger PIN: 593-242-701
+2026-01-02 22:41:45 | INFO     | werkzeug        | 127.0.0.1 - - [02/Jan/2026 22:41:45] "GET / HTTP/1.1" 200 -
+2026-01-02 22:41:50 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-02 22:41:50 | INFO     | multiple_agent  | ✓ Routed to SIMPLE_DATA in 2.54s
+2026-01-02 22:41:50 | INFO     | werkzeug        | 127.0.0.1 - - [02/Jan/2026 22:41:50] "POST /chat HTTP/1.1" 200 -
+2026-01-02 22:42:04 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-02 22:42:04 | INFO     | multiple_agent  | ✓ Routed to SIMPLE_DATA in 1.76s
+2026-01-02 22:42:04 | INFO     | werkzeug        | 127.0.0.1 - - [02/Jan/2026 22:42:04] "POST /chat HTTP/1.1" 200 -
+2026-01-02 22:43:33 | INFO     | werkzeug        |  * Detected change in '/home/tanav/Desktop/company_chatbot_prototype-my_branch/app.py', reloading
+2026-01-02 22:43:33 | INFO     | werkzeug        |  * Restarting with stat
+2026-01-02 22:43:47 | INFO     | werkzeug        |  * Restarting with stat
+2026-01-02 22:43:49 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:43:49 | INFO     | multiple_agent  | INITIALIZING OPTIMIZED MULTI-AGENT SYSTEM
+2026-01-02 22:43:49 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:43:49 | WARNING  | multiple_agent  | ⚠️  No database found - database features will be limited
+2026-01-02 22:43:49 | WARNING  | multiple_agent  | ⚠️  Expected database at: data/databases/company.db
+2026-01-02 22:43:49 | WARNING  | multiple_agent  | ⚠️  Upload a database file to enable full functionality
+2026-01-02 22:43:49 | INFO     | multiple_agent  | Loading vector index...
+2026-01-02 22:43:49 | INFO     | llama_index.core.indices.loading | Loading all indices.
+2026-01-02 22:43:49 | INFO     | multiple_agent  | ✓ Vector index ready
+2026-01-02 22:43:49 | INFO     | multiple_agent  | ✓ Router agent ready (gpt-4o-mini)
+2026-01-02 22:43:49 | WARNING  | multiple_agent  | ⚠️  Skipping database-dependent agents (no database loaded)
+2026-01-02 22:43:49 | INFO     | multiple_agent  | ✓ Document agent ready
+2026-01-02 22:43:49 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:43:49 | INFO     | multiple_agent  | ✓ SYSTEM READY
+2026-01-02 22:43:49 | INFO     | multiple_agent  | ✓ Query cache: {'size': 0, 'max_size': 50, 'ttl': 300}
+2026-01-02 22:43:49 | INFO     | multiple_agent  | ✓ Router agent: Ready
+2026-01-02 22:43:49 | INFO     | multiple_agent  | ✓ SQL agent: Waiting for database
+2026-01-02 22:43:49 | INFO     | multiple_agent  | ✓ Viz agent: Waiting for database
+2026-01-02 22:43:49 | INFO     | multiple_agent  | ✓ Analytics agent: Waiting for database
+2026-01-02 22:43:49 | INFO     | multiple_agent  | ✓ Document agent: Ready
+2026-01-02 22:43:49 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:43:49 | WARNING  | werkzeug        |  * Debugger is active!
+2026-01-02 22:43:49 | INFO     | werkzeug        |  * Debugger PIN: 593-242-701
+2026-01-02 22:49:11 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:49:11 | INFO     | multiple_agent  | INITIALIZING OPTIMIZED MULTI-AGENT SYSTEM
+2026-01-02 22:49:11 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:49:11 | INFO     | multiple_agent  | Loading database schema into cache...
+2026-01-02 22:49:11 | INFO     | multiple_agent  | Schema cached for 2 tables in 0.00s
+2026-01-02 22:49:11 | INFO     | multiple_agent  | ✓ Database ready: data/databases/company.db
+2026-01-02 22:49:11 | INFO     | multiple_agent  | Loading vector index...
+2026-01-02 22:49:11 | INFO     | llama_index.core.indices.loading | Loading all indices.
+2026-01-02 22:49:11 | INFO     | multiple_agent  | ✓ Vector index ready
+2026-01-02 22:49:11 | INFO     | multiple_agent  | ✓ Router agent ready (gpt-4o-mini)
+2026-01-02 22:49:11 | INFO     | multiple_agent  | ✓ SQL agent ready (gpt-4o-mini)
+2026-01-02 22:49:11 | INFO     | multiple_agent  | ✓ Visualization agent ready
+2026-01-02 22:49:11 | INFO     | multiple_agent  | ✓ Analytics agent ready
+2026-01-02 22:49:11 | INFO     | multiple_agent  | ✓ Document agent ready
+2026-01-02 22:49:11 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:49:11 | INFO     | multiple_agent  | ✓ SYSTEM READY
+2026-01-02 22:49:11 | INFO     | multiple_agent  | ✓ Schema cached: 2 tables
+2026-01-02 22:49:11 | INFO     | multiple_agent  | ✓ Query cache: {'size': 0, 'max_size': 50, 'ttl': 300}
+2026-01-02 22:49:11 | INFO     | multiple_agent  | ✓ Router agent: Ready
+2026-01-02 22:49:11 | INFO     | multiple_agent  | ✓ SQL agent: Ready
+2026-01-02 22:49:11 | INFO     | multiple_agent  | ✓ Viz agent: Ready
+2026-01-02 22:49:11 | INFO     | multiple_agent  | ✓ Analytics agent: Ready
+2026-01-02 22:49:11 | INFO     | multiple_agent  | ✓ Document agent: Ready
+2026-01-02 22:49:11 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:49:11 | INFO     | werkzeug        | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-01-02 22:49:11 | INFO     | werkzeug        | [33mPress CTRL+C to quit[0m
+2026-01-02 22:49:11 | INFO     | werkzeug        |  * Restarting with stat
+2026-01-02 22:49:13 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:49:13 | INFO     | multiple_agent  | INITIALIZING OPTIMIZED MULTI-AGENT SYSTEM
+2026-01-02 22:49:13 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:49:13 | INFO     | multiple_agent  | Loading database schema into cache...
+2026-01-02 22:49:13 | INFO     | multiple_agent  | Schema cached for 2 tables in 0.00s
+2026-01-02 22:49:13 | INFO     | multiple_agent  | ✓ Database ready: data/databases/company.db
+2026-01-02 22:49:13 | INFO     | multiple_agent  | Loading vector index...
+2026-01-02 22:49:13 | INFO     | llama_index.core.indices.loading | Loading all indices.
+2026-01-02 22:49:13 | INFO     | multiple_agent  | ✓ Vector index ready
+2026-01-02 22:49:13 | INFO     | multiple_agent  | ✓ Router agent ready (gpt-4o-mini)
+2026-01-02 22:49:13 | INFO     | multiple_agent  | ✓ SQL agent ready (gpt-4o-mini)
+2026-01-02 22:49:13 | INFO     | multiple_agent  | ✓ Visualization agent ready
+2026-01-02 22:49:13 | INFO     | multiple_agent  | ✓ Analytics agent ready
+2026-01-02 22:49:13 | INFO     | multiple_agent  | ✓ Document agent ready
+2026-01-02 22:49:13 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:49:13 | INFO     | multiple_agent  | ✓ SYSTEM READY
+2026-01-02 22:49:13 | INFO     | multiple_agent  | ✓ Schema cached: 2 tables
+2026-01-02 22:49:13 | INFO     | multiple_agent  | ✓ Query cache: {'size': 0, 'max_size': 50, 'ttl': 300}
+2026-01-02 22:49:13 | INFO     | multiple_agent  | ✓ Router agent: Ready
+2026-01-02 22:49:13 | INFO     | multiple_agent  | ✓ SQL agent: Ready
+2026-01-02 22:49:13 | INFO     | multiple_agent  | ✓ Viz agent: Ready
+2026-01-02 22:49:13 | INFO     | multiple_agent  | ✓ Analytics agent: Ready
+2026-01-02 22:49:13 | INFO     | multiple_agent  | ✓ Document agent: Ready
+2026-01-02 22:49:13 | INFO     | multiple_agent  | ======================================================================
+2026-01-02 22:49:13 | WARNING  | werkzeug        |  * Debugger is active!
+2026-01-02 22:49:13 | INFO     | werkzeug        |  * Debugger PIN: 593-242-701
+2026-01-02 22:49:39 | INFO     | werkzeug        | 127.0.0.1 - - [02/Jan/2026 22:49:39] "GET / HTTP/1.1" 200 -
+2026-01-02 22:49:49 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-02 22:49:49 | INFO     | multiple_agent  | ✓ Routed to SIMPLE_DATA in 7.02s
+2026-01-02 22:49:49 | INFO     | multiple_agent  | → Using SQL Agent (fast path)
+2026-01-02 22:49:49 | INFO     | multiple_agent  | Selected tables: ['employees', 'inventory']
+2026-01-02 22:49:51 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-02 22:49:51 | INFO     | multiple_agent  | ✓ SQL generated in 1.840s: SELECT * FROM employees LIMIT 100;...
+2026-01-02 22:49:51 | INFO     | multiple_agent  | ✗ Cache MISS
+2026-01-02 22:49:51 | INFO     | multiple_agent  | Executing SQL: SELECT * FROM employees LIMIT 100;...
+2026-01-02 22:49:51 | INFO     | multiple_agent  | ✓ Query returned 4 rows in 0.001s
+2026-01-02 22:49:51 | INFO     | multiple_agent  | Cached result for query: SELECT * FROM employees LIMIT 100;...
+2026-01-02 22:49:51 | INFO     | multiple_agent  | ✓ Total query time: 8.86s
+2026-01-02 22:49:51 | INFO     | werkzeug        | 127.0.0.1 - - [02/Jan/2026 22:49:51] "POST /chat HTTP/1.1" 200 -
+2026-01-02 22:50:49 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-02 22:50:49 | INFO     | multiple_agent  | ✓ Routed to SIMPLE_DATA in 1.83s
+2026-01-02 22:50:49 | INFO     | multiple_agent  | → Using SQL Agent (fast path)
+2026-01-02 22:50:49 | INFO     | multiple_agent  | Selected tables: ['employees', 'inventory']
+2026-01-02 22:50:51 | INFO     | httpx           | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-01-02 22:50:51 | INFO     | multiple_agent  | ✓ SQL generated in 1.834s: SELECT * FROM employees LIMIT 100;...
+2026-01-02 22:50:51 | INFO     | multiple_agent  | ✓ Cache HIT (age: 59.9s)
+2026-01-02 22:50:51 | INFO     | multiple_agent  | ✓ Total query time: 3.66s
+2026-01-02 22:50:51 | INFO     | werkzeug        | 127.0.0.1 - - [02/Jan/2026 22:50:51] "POST /chat HTTP/1.1" 200 -
